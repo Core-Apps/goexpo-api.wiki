@@ -31,7 +31,7 @@ http://core-apps.github.io/goexpo-api/examples/getExhibitor.html
 This operation can be used to determine the available search parameters for a "Get All Exhibitors" API call. The result will contain the list of parameters along with the type of field that should be used and any constraints that exist on the field (e.g. minimum length, maximum length, etc.).
 
 ### Example
-In this example, we're shown how to get the available search fields by using the "Get Exhibitor Parameters" API call. Those search fields are then used to populate a list of exhibitors based on ID, name, and email address using the "Get All Exhibitors" API call.
+In this example, we're shown how to get the available search fields by using the "Get Exhibitor Parameters" API call. Those search fields are then used to populate a list of exhibitors based on ID, name, email address, keyword, and a custom field using the "Get All Exhibitors" API call. One of the benefits of building your own search functionality using the API is having the freedom to search on many fields using a single search box. In the example shown, we combine "Company Name", "Keyword", and a custom field into a single search box and then use the value to search on all three attributes using the "Get All Exhibitors" API call.
 
 https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/searchExhibitors.html
 
