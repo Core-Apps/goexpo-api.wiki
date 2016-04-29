@@ -14,6 +14,7 @@ https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/getExhibitors.htm
 ### Live Demo
 
 http://core-apps.github.io/goexpo-api/examples/getExhibitors.html
+(Note: it may take a few seconds to load)
 
 ## Get One Exhibitor - /api/public/v1/exhibitor/{id}
 This operation can be used to retrieve data about one single exhibitor from GoExpo by adding the exhibitor's ID to the end of the URL.
