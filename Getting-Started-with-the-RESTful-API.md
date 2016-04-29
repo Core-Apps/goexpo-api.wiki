@@ -50,7 +50,8 @@ https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/getSeminars.html
 
 ### Live Demo
 
-http://core-apps.github.io/goexpo-api/examples/getSeminars.html
+http://core-apps.github.io/goexpo-api/examples/getSeminars.html  
+(Note: it may take a few seconds to load)
 
 ## Get One Seminar - /api/public/v1/seminar/{id}
 This operation can be used to retrieve data about one single seminar from GoExpo by adding the seminar's ID to the end of the URL.
