@@ -112,3 +112,9 @@ https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/searchSpeakers.ht
 ### Live Demo
 
 http://core-apps.github.io/goexpo-api/examples/searchSpeakers.html
+
+## Other Examples
+
+### List, Create, Get and Update Upgrade Packages
+
+https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/upgrade.html
