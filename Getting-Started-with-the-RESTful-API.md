@@ -7,21 +7,16 @@ All of the examples in the list of available operations use the sandbox demo sit
 This operation can be used to create a session token that will grant you read/write access to restricted sections of the API based on the user permissions set in GoExpo. Certain operations such as creating, updating, and deleting an upgrade package through the RESTful API will require a session token generated with a user account that has write access. Similarly, some operations such as getting a full list of exhibitors including those with the status of archived, disabled, etc. that are hidden from the public will require a session token generated with a user account that has read access. Calls that may require a session token will be noted in the swagger documentation with the inclusion of the token parameter.
 
 ### Example
+In this example, creating a session token is required to then create/update an upgrade package. If a session token isn't supplied in subsequent calls, you will not be able to proceed.
 
-TODO
-
-### Live Demo
-
-TODO
+https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/upgrade.html#L27-L36
 
 ## Delete Session Token - DELETE:/api/public/v1/session/{token}
 This operation can be used to delete an existing session token. Once deleted, no new API calls can be made with the specified session token and a new one must be created.
 
 ### Example
 
-TODO
-
-### Live Demo
+https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/upgrade.html#L137-L144
 
 TODO
 
