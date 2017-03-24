@@ -18,8 +18,6 @@ This operation can be used to delete an existing session token. Once deleted, no
 
 https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/upgrade.html#L137-L144
 
-TODO
-
 ## Get All Exhibitors - /api/public/v1/exhibitor
 This operation can be used to retrieve a list of exhibitors from GoExpo. Searching/filtering is supported by adding variables to the search URL (e.g. /api/public/v1/exhibitor?id=2). The list of available search parameters can be found by using the "Get Exhibitor Parameters" API call. 
 
