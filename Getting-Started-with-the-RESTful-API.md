@@ -14,7 +14,7 @@ TODO
 
 TODO
 
-## Delete Session Token - DELETE:/api/public/v1/session
+## Delete Session Token - DELETE:/api/public/v1/session/{token}
 This operation can be used to delete an existing session token. Once deleted, no new API calls can be made with the specified session token and a new one must be created.
 
 ### Example
