@@ -6,6 +6,8 @@ All of the examples in the list of available operations use the sandbox demo sit
 ## Create Session Token - POST:/api/public/v1/session
 This operation can be used to create a session token that will grant you read/write access to restricted sections of the API based on the user permissions set in GoExpo. Certain operations such as creating, updating, and deleting an upgrade package through the RESTful API will require a session token generated with a user account that has write access. Similarly, some operations such as getting a full list of exhibitors including those with the status of archived, disabled, etc. that are hidden from the public will require a session token generated with a user account that has read access. Calls that may require a session token will be noted in the swagger documentation with the inclusion of the token parameter.
 
+**Note:** Session tokens will expire if not used during a 15 minute timeout period. Each time the session token is used to make a call, the token will refresh and the 15 minute timeout will restart. After the expiration period, a new token will need to be generated.
+
 ### Example
 In this example, creating a session token is required to then create/update an upgrade package. If a session token isn't supplied in subsequent calls, you will not be able to proceed.
 
