@@ -3,18 +3,18 @@ The RESTful API provides a way to retrieve data from GoExpo for use in external 
 # Available Operations
 All of the examples in the list of available operations use the sandbox demo site here: https://n1a.goexposoftware.com/events/sbd. Additional documentation for the operations, parameters, etc. can be found in the Swagger documentation here: https://swagger.goexposoftware.com/?url=https://n1a.goexposoftware.com/events/sbd/goExpo/api/public/v1/swagger.json.
 
-## Create Session Token - POST:/api/public/v1/session
-This operation can be used to create a session token that will grant you read/write access to restricted sections of the API based on the user permissions set in GoExpo. Certain operations such as creating, updating, and deleting an upgrade package through the RESTful API will require a session token generated with a user account that has write access. Similarly, some operations such as getting a full list of exhibitors including those with the status of archived, disabled, etc. that are hidden from the public will require a session token generated with a user account that has read access. Calls that may require a session token will be noted in the swagger documentation with the inclusion of the token parameter.
+## Create API Token - POST:/api/public/v1/token
+This operation can be used to create an API token that will grant you read/write access to restricted sections of the API based on the user permissions set in GoExpo. Certain operations such as creating, updating, and deleting an upgrade package through the RESTful API will require an API token generated with a user account that has write access. Similarly, some operations such as getting a full list of exhibitors including those with the status of archived, disabled, etc. that are hidden from the public will require an API token generated with a user account that has read access. Calls that may require an API token will be noted in the swagger documentation with the inclusion of the token parameter.
 
-**Note:** Session tokens will expire if not used during a 15 minute timeout period. Each time the session token is used to make a call, the timer for the token will refresh and the 15 minute period will restart. After the expiration period, a new token will need to be generated.
+**Note:** API tokens will expire if not used during a 15 minute timeout period. Each time the API token is used to make a call, the timer for the token will refresh and the 15 minute period will restart. After the expiration period, a new token will need to be generated.
 
 ### Example
-In this example, creating a session token is required to then create/update an upgrade package. If a session token isn't supplied in subsequent calls, you will not be able to proceed.
+In this example, creating an API token is required to then create/update an upgrade package. If an API token isn't supplied in subsequent calls, you will not be able to proceed.
 
 https://github.com/Core-Apps/goexpo-api/blob/gh-pages/examples/upgrade.html#L27-L36
 
-## Delete Session Token - DELETE:/api/public/v1/session/{token}
-This operation can be used to delete an existing session token. Once deleted, no new API calls can be made with the specified session token and a new one must be created.
+## Delete API Token - DELETE:/api/public/v1/token/{token}
+This operation can be used to delete an existing API token. Once deleted, no new API calls can be made with the specified API token and a new one must be created.
 
 ### Example
 
